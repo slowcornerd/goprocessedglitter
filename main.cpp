@@ -10,6 +10,8 @@ static void run_ops() {
     write_circular_buffer();
     encode_hamming74_codeword();
     count_character_occurrences_map();
+    clip_point_into_rectangle();
+    morse_unique_transformations();
 }
 
 int main() {
